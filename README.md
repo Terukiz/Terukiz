@@ -13,7 +13,6 @@
 <div align="center">
   <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=Terukiz&theme=onedark" alt="GitHub Streak" height=150 /></a>
   <a href="https://awesome-github-stats.azurewebsites.net/index.html?cardType=level&theme=onedark&fontFamily=&preferLogin=false"><img alt="Terukiz's GitHub Stats" src="https://awesome-github-stats.azurewebsites.net/user-stats/Terukiz?cardType=level&theme=onedark&fontFamily=&preferLogin=false" height=150 /></a>
-  <img height=150 src="https://github-readme-stats.hackclub.dev/api/top-langs?username=Terukiz&layout=compact&langs_count=6&theme=onedark" />
 </div>
 
 ###
