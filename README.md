@@ -33,7 +33,7 @@
   <img src="https://www.pngmart.com/files/24/Tung-Tung-Tung-Sahur-PNG-Photos.png" height="50" alt="tung sahur" />
 </div>
 
-<h2 align="center">Help! Those guys are eating up my commits!</h2>
+<h2 align="center">My commits got skib!</h2>
 
 ###
 
