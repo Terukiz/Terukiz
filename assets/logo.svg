@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="Terukiz">
+  <g fill="#57606a">
+    <rect x="44" y="14" width="8" height="16" rx="2"/><rect x="76" y="14" width="8" height="16" rx="2"/><rect x="108" y="14" width="8" height="16" rx="2"/>
+    <rect x="44" y="130" width="8" height="16" rx="2"/><rect x="76" y="130" width="8" height="16" rx="2"/><rect x="108" y="130" width="8" height="16" rx="2"/>
+    <rect x="14" y="44" width="16" height="8" rx="2"/><rect x="14" y="76" width="16" height="8" rx="2"/><rect x="14" y="108" width="16" height="8" rx="2"/>
+    <rect x="130" y="44" width="16" height="8" rx="2"/><rect x="130" y="76" width="16" height="8" rx="2"/><rect x="130" y="108" width="16" height="8" rx="2"/>
+  </g>
+  <rect x="28" y="28" width="104" height="104" rx="14" fill="#24292f"/>
+  <circle cx="44" cy="44" r="5" fill="#57606a"/>
+  <text x="80" y="95" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#ffffff">TZ</text>
+</svg>
